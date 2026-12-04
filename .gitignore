@@ -225,3 +225,6 @@ __marimo__/
 # Advent of Code puzzle inputs
 spec.txt
 input.txt
+
+# PyCharm project configuration
+.idea/
